@@ -1,1 +1,1 @@
-Welcome to the pokedex-study wiki!
+The Poke10 application does not make use of any device or user information, maintaining its simple objective of informing about the topic that is addressed. There is no sharing of sensitive data to servers, emails or others.
